@@ -1,0 +1,110 @@
+<%- layout('/layouts/boilerplate') %>
+<body>
+  <div class="row">
+    <div class="col-8 offset-2">
+      <br />
+      <h3>Create a new listing</h3>
+      <form
+        action="/listings"
+        method="post"
+        class="needs-validation"
+        novalidate
+        enctype="multipart/form-data"
+      >
+        <div class="mb-3">
+          <label for="title" class="form-lable">Title</label>
+          <input
+            name="listing[title]"
+            id="title"
+            required
+            placeholder="title"
+            class="form-control"
+          />
+          <div class="valid-feedback">Looks good!</div>
+
+          <!-- Shows when input is invalid -->
+          <div class="invalid-feedback">Please enter a title.</div>
+        </div>
+
+        <div class="mb-3">
+          <label for="description" class="form-lable">Description</label>
+          <textarea
+            id="description"
+            name="listing[description]"
+            required
+            class="form-control"
+          ></textarea>
+          <div class="valid-feedback">Looks good!</div>
+
+          <!-- Shows when input is invalid -->
+          <div class="invalid-feedback">Please enter a description.</div>
+        </div>
+
+        <div class="mb-3">
+          <label for="image" class="form-label">Upload Image</label>
+          <input
+            type="file"
+            class="form-control"
+            id="image"
+            name="listing[image]"
+          />
+        </div>
+
+        <div class="row">
+          <div class="mb-3 col-4">
+            <label for="price" class="form-lable">Price</label>
+            <input
+              id="price"
+              class="form-control"
+              required
+              placeholder="1200"
+              name="listing[price]"
+            />
+            <div class="valid-feedback">Looks good!</div>
+
+            <!-- Shows when input is invalid -->
+            <div class="invalid-feedback">Please enter a valid price.</div>
+          </div>
+
+          <div class="mb-3 col-8">
+            <label for="country" class="form-lable">Country</label>
+            <input
+              id="country"
+              class="form-control"
+              required
+              type="text"
+              name="listing[country]"
+              placeholder="India"
+            />
+            <div class="valid-feedback">Looks good!</div>
+
+            <!-- Shows when input is invalid -->
+            <div class="invalid-feedback">Please enter a Country.</div>
+          </div>
+        </div>
+
+        <!--  for next -->
+
+        <div class="mb-3">
+          <label for="location" class="form-lable">Location</label>
+          <input
+            id="location"
+            required
+            class="form-control"
+            type="text"
+            name="listing[location]"
+            placeholder="Mumbai Maharashtra"
+          />
+          <div class="valid-feedback">Looks good!</div>
+
+          <!-- Shows when input is invalid -->
+          <div class="invalid-feedback">Please enter a Location.</div>
+        </div>
+
+        <br />
+        <button class="btn btn-dark add-btn">Add</button>
+      </form>
+      <br />
+    </div>
+  </div>
+</body>
