@@ -1,9 +1,14 @@
 const mongoose = require('mongoose');
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 const initData = require('./data.js');
 const Listing = require('../models/listing.js');
 
 async function main() {
-    await mongoose.connect('mongodb://127.0.0.1:27017/wanderlust');
+    if (!process.env.MONGO_URL) {
+      throw new Error("MONGO_URL is not set");
+    }
+    await mongoose.connect(process.env.MONGO_URL);
   }
   main().then(()=>{
                 console.log("Connected to db");

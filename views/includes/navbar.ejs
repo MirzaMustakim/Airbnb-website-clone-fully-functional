@@ -18,14 +18,14 @@
     </form>
   </div>
 
-              <div class="navbar-nav ms-auto">
+              <div class="navbar-nav ms-auto align-items-md-center gap-2">
       <!-- here if my user is not present then -->
-          <a class="nav-link" href="/listings/new">Airbnb your home</a>
+          <a class="nav-action-btn" href="/listings/new">Airbnb your home</a>
               <% if(!currUser){ %>  
-        <a class="nav-link active" aria-current="page" href="signup"><b>Sign up</b></a>
-        <a class="nav-link" href="/login"><b>Login</b></a>
+        <a class="nav-action-btn" aria-current="page" href="/signup">Sign up</a>
+        <a class="nav-action-btn" href="/login">Login</a>
            <% } %> <% if(currUser){ %>
-        <a class="nav-link" href="/logout"><b>Log out</b></a>
+        <a class="nav-action-btn" href="/logout">Log out</a>
         <% } %>
       </div>
     </div>
@@ -46,4 +46,18 @@
     display: inline;
     margin-right: 0.5rem;
   }
+ .nav-action-btn{
+   display: inline-block;
+   background-color: #fe424d;
+   color: white;
+   border-radius: 0.375rem;
+   padding: 0.375rem 0.75rem;
+   text-decoration: none;
+   white-space: nowrap;
+ }
+ .nav-action-btn:hover,
+ .nav-action-btn:focus{
+   background-color: #e63b45;
+   color: white;
+ }
 </style>
