@@ -8,7 +8,7 @@ const {
   validateReviews,
   isLoggedIn,
   isReviewAuthor,
-} = require("../middleware.js");
+} = require("../appMiddleware.js");
 
 // here we gets the reviews
 router.post(

@@ -4,7 +4,7 @@ const wrapAsync = require("../utils/wrapAsync");
 const { listingSchema, reviewSchema } = require("../schema.js");
 const ExpressError = require("../utils/ExpressErrors.js");
 const Listing = require("../models/listing.js");
-const { isLoggedIn, isOwner, validateListing } = require("../middleware");
+const { isLoggedIn, isOwner, validateListing } = require("../appMiddleware");
 // Multer (for file upload - will use later in POST/PUT)
 const multer = require("multer");
 const { storage } = require("../cloudconfig.js");
